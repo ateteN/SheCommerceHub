@@ -1,0 +1,82 @@
+/* Navbar.module.css - Revised */
+
+/* Container for the whole navbar */
+.navbar {
+  /* Deep Indigo background, a more modern primary color */
+  background-color: #ec4899; /* Indigo-500 equivalent */
+  padding: 12px 32px; /* Adjusted padding for a slimmer look */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); /* Slightly stronger shadow */
+}
+
+/* Left side navigation links */
+.navLinks {
+  display: flex;
+  align-items: center; /* Ensure vertical alignment with auth links */
+  gap: 28px; /* Increased space between links for better breathing room */
+}
+
+/* Right side auth links */
+.authLinks {
+  display: flex;
+  align-items: center;
+  gap: 16px; /* Space between Login and Register button */
+}
+
+/* Normal link */
+.link {
+  color: whitesmoke; /* Lighter indigo for subtle contrast */
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 8px 0; /* Add vertical padding for larger click area */
+  transition: color 0.3s ease-in-out;
+}
+
+.link:hover {
+  color: white; /* White on hover for better emphasis */
+  text-decoration: none; /* Removed underline from hover for a cleaner look */
+}
+
+/* Active link style */
+.activeLink {
+  color: white; /* Vibrant Teal accent color */
+  text-decoration: none; /* No underline */
+  font-weight: 700; /* Bolder for current page */
+  border-bottom: 2px solid white; /* Underline effect using border-bottom */
+  padding: 8px 0 6px 0; /* Adjust padding to make room for the border */
+}
+
+/* Register button - styled as a primary call to action */
+.registerButton {
+  background-color: white; /* Cyan/Teal for high contrast */
+  color: black; /* Match text to the navbar background color */
+  padding: 10px 18px;
+  border-radius: 9999px; /* Pill shape */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+  border: 2px solid transparent; /* Prepare for border on hover */
+  transition: all 0.3s ease-in-out;
+}
+
+.registerButton:hover {
+  background-color: black; /* Lighter cyan on hover */
+  color: whitesmoke;
+  /* transform: translateY(-1px);  */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Login link specifically - styled to be next to the button */
+.authLinks .link {
+  color: white; /* Make the Login link white for better prominence next to the button */
+}
+
+/* Auth active link uses a lighter border color for differentiation */
+.authLinks .activeLink {
+  border-bottom: 2px solid white;
+  color: white;
+}
