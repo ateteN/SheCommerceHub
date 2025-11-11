@@ -1,0 +1,92 @@
+.container {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.loginMessage {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+.postCard {
+  background-color: #fff0f5;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.postContent {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.commentsSection {
+  margin-top: 10px;
+  padding-left: 15px;
+}
+
+.commentCard {
+  background-color: #ffe6f0;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.commentActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.likeButton, .replyButton {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.likeButton:hover, .replyButton:hover {
+  background-color: #b0276e;
+}
+
+.replies {
+  padding-left: 15px;
+  margin-top: 5px;
+}
+
+.addComment {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.addComment input {
+  flex: 1;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.addComment button {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.addComment button:hover {
+  background-color: #b0276e;
+}
